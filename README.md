@@ -1,2 +1,2 @@
-# Index.html
+# index.html
 School arab and nagagra
